@@ -1,0 +1,391 @@
+---
+title: "Fairness Audit Framework"
+output: html_document
+date: "2025-08-25"
+---
+
+
+## 1. Framework Overview
+The Fairness Audit Framework consists of the following components:
+	Process Overview: This includes the objectives, inputs, outputs, and the tools and techniques.
+	User Guide: This includes the step-by-step activities, responsibility assignments, and stakeholder engagement techniques.
+
+## 2. Process Overviews
+The farmwork consists of 5 processes:
+	Assess Historical and Societal Context.
+	Select Fairness Definition.
+	Identify Bias Source.
+	Define Fairness Metrics.
+	Develop an Integrated Audit Framework.
+
+2.1 Assess Historical and Societal Context:
+2.1.1 Objectives: 
+This process is aimed at:
+	Identify the related historical and societal discrimination patterns concerning the application domain.
+	Mapping the identified patterns of discrimination against system risks.
+	Prioritizing the risks associated with the AI application.   
+Figure 1.1 shows an overview of the process inputs, tools and techniques, and outputs.
+ 
+Figure 1: Asees Historical and Societal Context
+# 2.1.2 Inputs:
+	Application Domain Knowledge: This knowledge base comprises the following:
+	The standards, laws, and best practices that are associated with this domain.
+	The application operates in this domain.
+	The stakeholders connected with this domain.
+	Historical Knowledge: these include the following:
+	Historical patterns of discrimination: What is the existing documentation?
+	Historical Data Sources. What are the historical data sources providing information to the system, how they were collected, and what historical contexts shaped their collection? 
+	Categorical Formation: What are the relevant categories used in this domain (e.g., race, gender, age, creditworthiness), and how have these categorizations changed over time? 
+	Measurement Approaches: How are the key variables historically measured in this domain? Are these measurements encoding historical biases? 
+	Technology Aspects:
+	Previous Systems: What previous systems served similar functions in this domain? How did these systems perpetuate or challenge existing discrimination? 
+	Future Amplification: How might automation intensify historical biases beyond prior systems, and what emerging features increase associated risks?
+# 2.1.3 Tools and Techniques:
+	Questionnaires: Relevant questionnaires should be completed by the relevant stakeholders, domain experts, service beneficiaries, and advocates.  These questionnaires are said to collect patterns of discrimination from the different viewpoints of domain stakeholders. 
+	Stakeholder Register: A database to identify, analyze, and document the key stakeholders who are involved in AI system development or are affected by its implementation.
+	Stakeholder Engagement Techniques: The various ways to involve the stakeholders in process implementations, such as interviews, brainstorming, focus groups, and workshops.
+	Risk Identification Matrix: This matrix is designed to assess and classify the documented patterns of discrimination according to their severity, likelihood, and relevance. A qualitative measure, such as low, medium, and high, can be used to assess these factors. The risk score is equal to the multiplication of the three qualitative variables.  
+	User Guide: A structured and formative procedure manual designed to guide users in implementing the process in a step-by-step manner. 
+
+The tools and techniques are integrated to form a unified historical and societal assessment toolkit.
+# 2.1.4 Outputs:
+	Prioritized Discrimination Patterns: A document that describes the historical pattern of discrimination, maps them into the relevant stakeholders, and prioritizes them according to their anticipated risks associated with the AI system.
+	Recommendations: Documented actionable recommendations for subsequent design and development phases. 
+
+## 2.2 Select Fairness Definition.
+# 2.2.1 Objectives: 
+The objectives of this process are to:
+	Translate the abstract fairness concepts into a practical selection methodology. 
+	Map application contexts to appropriate fairness definitions. 
+	Create structured approaches for navigating inherent tensions between competing fairness criteria. 
+	Balance theoretical thoroughness with practical usability relevant to the business environment. 
+Figure 1.2 shows an overview of the process inputs, tools & techniques, and outputs.
+ 
+Figure ‎2: Select Fairness Definition
+
+# 2.2.2 Inputs:
+	Prioritized Discrimination Patterns: (Output from the previous process).
+	Recommendations: (Output from the previous process).
+	Fairness Definition Catalog: This catalog documents the set of fairness definitions relevant to the application domain.  
+# 2.2.3 Tools and Techniques
+	Decision Analysis: To select the most appropriate fairness metrics among the group and individual fairness models. The decision process may navigate the impossibility trade-offs by creating an explicit prioritization of fairness definitions based on institutional values or legal requirements. Moreover, the decision should consider the intersectionality of multiple marginalized groups (e.g., race & gender, race & age, age & gender, etc.).
+	Error Impact Analysis: To determine which type of error is more harmful. 
+	If false negatives (FN) are more harmful, then equal opportunity is a mandatory fairness definition. 
+	If false positives (FP) are more harmful, then predictive equality is a mandatory fairness definition. 
+	If both error types are equally critical, then equalized odds is a mandatory fairness definition. 
+	Stakeholder Register: A database to identify, analyze, and document the key stakeholders who are involved in AI system development or are affected by its implementation.
+	Stakeholder Engagement Techniques: The various ways to involve the stakeholders in process implementations, such as interviews, brainstorming, focus groups, and workshops.
+	User Guide: A structured and formative procedure manual designed to guide users in implementing the process in a step-by-step manner. 
+
+The tools and techniques are integrated to form a unified fairness definition selection toolkit.
+
+# 2..2.4 Outputs
+	Selected Fairness Attributes: The appropriate fairness models are selected, accompanied by their rationale and implementation guidance. 
+	Recommendations: Documented actionable recommendations for subsequent design and development phases. 
+
+## 2.3 Identify Bias Source
+# 2.3.1 Objectives
+The objectives of this process are to perform the following:
+	Translating theoretical bias taxonomies into practical identification methodologies for technical audiences. 
+	Creating structured approaches for prioritizing identified bias sources. 
+	Balancing comprehensive analysis with practical usability in business environments.
+
+Figure 1.3 shows an overview of the process inputs, tools & techniques, and outputs.
+ 
+Figure ‎3: Identify Bias Source
+
+# 2.3.2 Inputs
+	Prioritized Discrimination Patterns
+	Selected Fairness Attributes
+	Previous Recommendations
+	Types of Bias: These include:
+	Historical Bias.
+	Representation Bias.
+	Measurement Bias.
+	Learning Bias
+	Evaluation Bias.
+	Aggregation Bias.
+	Deployment Bias.
+
+## 2.3.3 Tools and Techniques
+	Detection Tools: These include
+	Historical Context Assessment Tool 
+	Fairness Definition Selection Tool 
+	Quantitative Techniques 
+	Prioritization Framework: This framework includes the following elements:
+	Assessment Attributes: Which includes attributes such as severity, scope, persistence, intervention feasibility, and historical alignments.
+	Priority Scoring: Which assigns quantified weights for the assessment attributes according to a specific mathematical formula. 
+	Priority Categories: The types of bias are categorized to High, Medium, and Low, according to their calculated scores.
+
+	Stakeholder Register: A database to identify, analyze, and document the key stakeholders who are involved in AI system development or are affected by its implementation.
+	Stakeholder Engagement Techniques: The various ways to involve the stakeholders in process implementations, such as interviews, brainstorming, focus groups, and workshops.
+	User Guide: A structured and formative procedure manual designed to guide users in implementing the process in a step-by-step manner. 
+
+The tools and techniques are integrated to form a unified bias source identification toolkit.
+# 2.3.4 Outputs
+	Identified Bias Sources [Analyzed, Prioritized]: This includes a list of the identified and prioritized bias sources.
+	Recommendations: Documented actionable recommendations for subsequent design and development phases. 
+
+## 2.4 Define Fairness Metrics
+# 2.4.1 Objectives
+This process aims at performing the following:
+	Translating fairness definitions into metrics. 
+	Selecting appropriate statistical validation approaches for different metrics. 
+	Creating communication strategies for fairness results. 
+	Developing practical implementation guidance for technical teams. 
+	Integrating quantitative assessment with previous fairness components. 
+
+Figure 1.4 shows an overview of the process inputs, tools & techniques, and outputs.
+ 
+Figure 4: Define Fairness Metrics
+# 2.4.2 Inputs
+	Identified Bias Sources [Analyzed, Prioritized]: This includes a list of the identified and prioritized bias sources.
+	Selected Fairness Attributes: The appropriate fairness models are selected, accompanied by their rationale and implementation guidance. 
+	Recommendations: Documented actionable recommendations from the previous processes.
+# 2.4.3 Tools and Techniques
+	Metrics Selection Method: To select the metrics matching the selected fairness definitions. 
+	Intersectional Analysis: To ensure that the selected metrics are workable across multiple, overlapping demographic dimensions rather than treating protected attributes in isolation.
+	Statistical Evaluation: To ensure that the selected metrics represent genuine issues rather than abstract statistical artifacts. It also enables revaluation across demographic groups with different sample sizes, distributions, and representational characteristics.
+	Visualization and Reporting System: To create communication strategies presenting the fairness results. 
+	Stakeholder Register: A database to identify, analyze, and document the key stakeholders who are involved in AI system development or are affected by its implementation.
+	Stakeholder Engagement Techniques: The various ways to involve the stakeholders in process implementations, such as interviews, brainstorming, focus groups, and workshops.
+	User Guide: A structured and formative procedure manual designed to guide users in implementing the process in a step-by-step manner. 
+
+The tools and techniques are integrated to form a unified fairness metrics identification toolkit.
+# 2.4.4 Outputs
+	Fairness Disparity Results 
+	Results showing primary metrics across groups.
+	Confidence intervals, statistical significance, and acceptable thresholds. 
+	Intersection analysis results showing metric values across all intersectional groups.
+	Recommendations: Documented actionable recommendations for subsequent design and development phases. 
+
+## 2.5 Develop an Integrated Audit Framework
+# 2.5.1 Objectives
+	To create a unified workflow that documents the four mentioned processes in a harmonized manner.
+	To engage the key stakeholders.
+	To balance comprehensiveness with ease of adoption and organizational usability.
+	To create a glossary that helps various stakeholders understand the key AI ethics terminologies.
+
+ # 2.5.2 Inputs 
+	Historical and Societal Assessment Toolkit
+	Fairness Metrics Identification Toolkit
+	Bias Source Identification Toolkit
+	Fairness Metrics Identification Toolkit
+
+## 2.5.3 Tools and Techniques
+	Stakeholder Register: A database to identify, analyze, and document the key stakeholders who are involved in AI system development or are affected by its implementation.
+	Stakeholder Engagement Techniques: The various ways to involve the stakeholders in process implementations, such as interviews, brainstorming, focus groups, and workshops.
+
+# 2.5.4 Outputs
+	Fairness Audit Framework: To guide the implementation of the four processes systematically. This framework consists of the following:
+	User Guide: Which systematically articulates each process with the following components:
+	Process Description: Refers to the inputs, tools & techniques, and outputs relevant to each process.
+	Procedures: A step-by-step activity description followed by the implementation team.
+	RACI Matrix: Explains who is responsible, accountable, informed, and consulted to perform each process.
+	Change Request Procedures: Describes how changes to the framework would be managed.
+	Stakeholder Engagement Plan: This describes how the various stakeholders are involved during the fairness audit.
+
+Figure 1.5 shows the big picture of the audit process
+ 
+Figure ‎5: Fairness Audit Framework
+ 
+## 3. User Guide
+# 3.1 Assess Historical and Societal Context
+# 3.1.1 Description:
+The process objectives, inputs, tools & techniques, and outputs are described in Section 2.1.
+
+# 3.1.2 Procedures:
+The implementation procedure consists of three sequential steps.
+STEP 1: Information Elicitation
+	The Team shall engage with domain subject experts, historians, representatives of the affected communities, and technical experts to understand the different viewpoints on the discrimination patterns.  
+	They use multiple techniques to draw out the required information, such as interviews, focus groups, and questionnaires, as appropriate to the context and the stakeholder preferences.
+STEP 2: Compilation and Documentation
+	The team shall compile and document the results of the elicitation activities in a context assessment document. 
+	The team shall revise and finalize the document with the respective stakeholders to confirm the accuracy and coverage of the document.
+	The team shall prepare an executive report for the engagement of the business leadership.
+STEP 3: Discrimination Patterns - Risk Analysis
+	The team shall design a Risk Identification Matrix to assess and classify the documented patterns of discrimination according to their severity, likelihood, and relevance. A qualitative measure, such as low, medium, and high, can be used to assess these factors. The risk score is equal to the multiplication of the three qualitative variables.  The following components describe the process:
+	Historical Pattern: Specific documented pattern of discrimination with historical evidence.
+	Severity: Impact of this bias if perpetuated (High/Medium/Low):
+	High: Directly impacts fundamental rights or life outcomes.
+	Medium: Creates significant disparities in opportunities or resources.
+	Low: Creates differential experiences but with limited material impact.
+	Likelihood: Probability of this pattern manifesting in AI systems:
+	High: Pattern frequently appears in similar systems.
+	Medium: Pattern occasionally appears in similar systems.
+	Low: Pattern rarely appears in similar systems.
+	Relevance: Applicability to the specific AI system being developed:
+	High: Direct applicability to the system's domain/purpose.
+	Medium: Partial applicability to certain system components.
+	Low: Limited applicability but potential for manifestation.
+	Priority Score: Calculated as Severity × Likelihood × Relevance:
+	7-9: Critical priority - Requires immediate mitigation.
+	5-6: High priority - Requires mitigation if the launch is successful.
+	3-4: Medium priority - Requires monitoring after successful launch.
+	1-2: Low priority - No action needed.
+STEP 4: Reporting and Approvals
+	The team shall document any actionable recommendations received from the different stakeholders for subsequent design and development phases. 
+	The team shall present the prioritized pattern of discrimination and relevant actions to the business leadership to get their buy-in and approval. 
+STEP 5: Knowledge Management
+	The team shall store the document in a repository, with suitable indexing and agreed-on access criteria.
+
+ 
+# 3.2 Select Fairness Definition
+# 3.2.1 Description
+The process objectives, inputs, tools & techniques, and outputs are described in Section 2.2.
+
+# 3.2.2 Procedures
+STEP 1: Prepare a Fairness Definition Catalog
+	The team shall document the fairness definitions relevant to the application domain. The catalog may include, but is not limited to, the following:
+	Group Fairness Metrics:
+	Demographic Parity.
+	Equal Opportunity.
+	Equalized Odds.
+	Predictive Parity.
+	Individual Fairness Metrics:
+	Similarity-Based Fairness.
+	Fairness Through Awareness.
+	Counterfactual Fairness
+	The team shall describe each fairness definition with its mathematical notion, when to use it, its limitations, and some examples to explain its application.
+STEP 2: Select the Appropriate Fairness Definition
+	Discuss the relevance of each fairness definition with the prioritized patterns of discrimination.
+	Agree on decision-making criteria based on explicit prioritization of fairness definitions that synchronize the organizational values and legal requirements. You may consult a professional business analyst.
+	Navigate the impossibility of trade-offs based on the agreed-on decision-making criteria. 
+	Consider the intersectionality of multiple marginalized groups (e.g., race & gender, race & age, age & gender, etc.).
+STEP 3: Reporting and Approvals
+	The team shall document any actionable recommendations received from the different stakeholders for subsequent design and development phases. 
+	The team shall present the selected fairness definitions and the basis of selection to the business leadership to get their buy-in and approval. 
+STEP 4: Knowledge Management
+	The team shall store the document in a repository, with suitable indexing and agreed-on access criteria.
+
+## 3.3 Identify Source Bias
+# 3.3.1 Description
+The process objectives, inputs, tools & techniques, and outputs are described in Section 2.33.
+
+# 3.3.2 Procedure
+STEP 1: Detect the Types of Bias
+	Study in detail the prioritized patterns of discrimination and the selected fairness definition.
+	Classify the types of bias along with indicators and examples. 
+	Map the appropriate types of bias to the relevant pattern of discrimination and fairness definition.
+STEP 2: Prioritize the Types of Bias
+	Prioritize the different types of bias using assessment attributes that comprise severity, scope, persistence, intervention feasibility, and historical alignments.
+	Assign quantified weights for the assessment attributes, such that:
+	Priority Score = ∑_(i=1)^5▒〖〖Attribute〗_i  × 〖Weight〗_i 〗.
+	Attribute = {Severity, Scope, Persistence, Intervention Feasibility, Historical Alignment}.
+	Attributei = 1 to 5.
+	∑_(i=1)^5▒〖〖Weight〗_i=1〗.
+	Categorize the types of bias according to the calculated priority score, such that: 
+	High Priority: Score ≥ 4.0 
+	Medium Priority: 3.0 ≤ Score < 4.0 
+	Low Priority: Score < 3.0 
+ STEP 3: Reporting and Approvals
+	The team shall document any actionable recommendations received from the different stakeholders for subsequent design and development phases. 
+	The team shall present the prioritized types of bias and their rationale to the business leadership to get their buy-in and approval. 
+STEP 4: Knowledge Management
+	The team shall store the document in a repository, with suitable indexing and agreed-on access criteria.
+
+## 3.4 Define Fairness Metrics
+
+# 3.4.1 Description
+The process objectives, inputs, tools & techniques, and outputs are described in Section 2.4.
+
+# 3.4.2 Procedures
+STEP 1: Suggest Fairness Metrics
+	Group the list of prioritized types of bias according to the problem type: classification, regression, ranking, or clustering.
+	If it is a classification problem, go to STEP 2.
+	If it is a regression problem, go to STEP 3.
+	If it is a ranking problem, go to STEP 4.
+	If it is a clustering problem, go to STEP 5.
+SPEP 2: Fair Classification Metrics
+	Use the confusion matrix metrics: 
+	True Positive Rate (TPR) = TP / (TP + FN)
+	False Positive Rate (FPR) = FP / (FP + TN)
+	Precision (PPV) = TP / (TP + FP)
+	Negative Predictive Value (NPV) = TN / (TN + FN)
+	Start with the highest priority bias.
+	If you focus on equal positive prediction rates across groups, then use Demographic Parity.
+	If you focus on equal true positive rates across groups, then use Equal Opportunity.
+	If you focus on equal true and false positive rates across groups, then use Equalized Odds.
+	If you focus on equal precision (positive predictive value) across groups, then use Predictive Parity.
+	Repeat until covering the listed types of bias.
+# SPEP 3: Fair Regression Metrics
+	Start with the highest priority bias.
+	If you focus on whether different groups receive similar average predictions, then use Demographic Parity.
+	If you want similar individuals to receive similar predictions, then use Individual Fairness, such as Similarity-Based Consistency.
+	Otherwise, consult a fairness modeling SME.
+	Repeat until covering the listed types of bias.
+SPEP 4: Fair Ranking Metrics
+	Start with the highest priority bias.
+	If you want to ensure that protected groups appear proportionally in top-k results, then use Demographic Parity.
+	If you want individuals to be ranked similarly regardless of group membership, then use Individual Fairness, such as Similarity-Based Consistency.
+	Otherwise, consult a fairness modeling SME.
+	Repeat until covering the listed types of bias.
+SPEP 5: Fair Clustering Metrics
+	Consult a fairness modeling SME.
+STEP 6: Validate the Fairness Metrics
+	For group fairness metrics, use the following techniques:
+	Disparity Significance Testing: To test whether fairness metric differences across groups are statistically significant.
+	Error Disparity Validation: To assess whether errors are unevenly distributed across groups.
+	Robustness & Sensitivity Analysis: To test how fairness metrics behave under different modeling choices.
+	For individual fairness metrics, use the following techniques:
+	Similarity-Based Consistency Checks: To test whether similar individuals receive similar predictions.
+	Counterfactual and Causal Inference: Used to simulate how predictions would change if sensitive attributes were altered.
+	Robustness and Sensitivity Analysis: To test how fairness metrics behave under perturbations.
+	Intersectional validation: To validate fairness across combinations of protected attributes.
+	Consult a fairness modeling professional for mathematical notions and further technical details.
+STEP 7: Recommend Intervention Strategies
+If you have findings and recommendations for the subsequent phases, document them in a separate document titled: “Fairness Audit Recommendations”.
+STEP 8: Reporting and Approvals
+	The team shall document any actionable recommendations received from the different stakeholders for subsequent design and development phases. 
+	The team shall present the selected fairness metrics and the basis of selection to the business leadership to get their buy-in and approval. 
+STEP 9: Knowledge Management
+	The team shall store the document in a repository, with suitable indexing and agreed-on access criteria.
+
+## 3.5 RACI Matrix
+The RACI matrix, short for Responsible, Accountable, Consulted, Informed, is a powerful tool in project management and governance. It helps clarify roles, eliminate confusion, and streamline decision-making, especially in complex, multi-stakeholder initiatives, such as fairness audit projects.
+RACI Role Definitions
+	 Responsible
+	Executes the task or delivers the work.
+	Multiple people can be assigned.
+	Has the authority and resources to act.
+	Accountable
+	Owns the final decision or outcome.
+	Only one person should be accountable per task.
+	Can delegate work but remains answerable.
+	Consulted
+	Provides input, expertise, or feedback.
+	Engaged in two-way communication.
+	Often includes subject-matter experts or stakeholders.
+	Informed
+	Kept up to date on progress or decisions.
+	Receives one-way communication.
+	May include management, external partners, or regulatory bodies 
+
+The table below shows the RSCI matrix for the project.
+ 
+## 3.6 Stakeholder Engagement Techniques
+Stakeholder collaboration is crucial to the project's success. It enables the audit team to understand the different viewpoints and to elicit the information that facilitates project work. 
+Engagement comprises several techniques used by the audit team. These include, but are not limited to, the following:
+	Interviews
+	One-on-one or small-group conversations.
+	Deep, qualitative insight into stakeholder perspectives.
+	Questionnaires / Surveys
+	Used to collect standardized responses from large audiences.
+	Efficient quantitative analysis.
+	Focus Groups
+	Facilitated discussions with selected stakeholders.
+	Uncover collective views, conflicts, and shared priorities.
+	Ideal for exploring sensitive or complex issues.
+	 Workshops
+	Interactive sessions to co-create, validate, or plan.
+	Enable collaboration across diverse stakeholder types.
+	Useful for scoping requirements and identifying auditing risks.
+# 3.7 Supportive References
+# 3.7.1 Fairness Notions:
+	Makhlouf, K., Zhioua, S., & Palamidessi, C. (2021). Machine learning fairness notions: Bridging the gap with real-world applications. Information Processing & Management, 58(5), 102642.
+	Barocas, S., Hardt, M., & Narayanan, A. (2023). Fairness and machine learning: Limitations and opportunities. MIT press.
+# 3.7.2 Stakeholder Engagement, Project Processes, and Requirements   
+	Project Management Institute. 2021. A Guide to the Project Management Body of Knowledge (PMBOK Guide). 7th ed. Newton Square, PA: Project Management Institute.
+	International Institute of Business Analysis. (2015). Babok : a guide to the business analysis body of knowledge. Toronto, Ontario, Canada :International Institute of Business Analysis,
+
+

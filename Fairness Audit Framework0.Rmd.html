@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.42">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="dcterms.date" content="2025-08-25">
+
+<title>Fairness Audit Framework</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="Fairness Audit Framework0.Rmd_files/libs/clipboard/clipboard.min.js"></script>
+<script src="Fairness Audit Framework0.Rmd_files/libs/quarto-html/quarto.js"></script>
+<script src="Fairness Audit Framework0.Rmd_files/libs/quarto-html/popper.min.js"></script>
+<script src="Fairness Audit Framework0.Rmd_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="Fairness Audit Framework0.Rmd_files/libs/quarto-html/anchor.min.js"></script>
+<link href="Fairness Audit Framework0.Rmd_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="Fairness Audit Framework0.Rmd_files/libs/quarto-html/quarto-syntax-highlighting-2f5df379a58b258e96c21c0638c20c03.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="Fairness Audit Framework0.Rmd_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="Fairness Audit Framework0.Rmd_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="Fairness Audit Framework0.Rmd_files/libs/bootstrap/bootstrap-c0367b04c37547644fece4185067e4a7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+
+
+</head>
+
+<body class="fullcontent">
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Fairness Audit Framework</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">2025-08-25</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="framework-overview" class="level2">
+<h2 class="anchored" data-anchor-id="framework-overview">1. Framework Overview</h2>
+<p>The Fairness Audit Framework consists of the following components:</p>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; Process Overview: This includes the objectives, inputs, outputs, and the tools and techniques.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; User Guide: This includes the step-by-step activities, responsibility assignments, and stakeholder engagement techniques.</p>
+</section>
+<section id="process-overviews" class="level1">
+<h1>2. Process Overviews</h1>
+<p>The farmwork consists of 5 processes:</p>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; Assess Historical and Societal Context.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; Select Fairness Definition.</p>
+<p>3.&nbsp;&nbsp;&nbsp;&nbsp; Identify Bias Source.</p>
+<p>4.&nbsp;&nbsp;&nbsp;&nbsp; Define Fairness Metrics.</p>
+<p>5.&nbsp;&nbsp;&nbsp;&nbsp; Develop an Integrated Audit Framework.</p>
+<section id="assess-historical-and-societal-context" class="level2">
+<h2 class="anchored" data-anchor-id="assess-historical-and-societal-context">2.1 Assess Historical and Societal Context:</h2>
+<section id="objectives" class="level3">
+<h3 class="anchored" data-anchor-id="objectives">2.1.1 Objectives:</h3>
+<p>This process is aimed at:</p>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; Identify the related historical and societal discrimination patterns concerning the application domain.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; Mapping the identified patterns of discrimination against system risks.</p>
+<p>3.&nbsp;&nbsp;&nbsp;&nbsp; Prioritizing the risks associated with the AI application.&nbsp;&nbsp;</p>
+<p>Figure 1.1 shows an overview of the process inputs, tools and techniques, and outputs.</p>
+<p><img src="images/clipboard-1980894993.png" class="img-fluid"></p>
+<p>Figure 1: Asees Historical and Societal Context</p>
+</section>
+<section id="inputs" class="level3">
+<h3 class="anchored" data-anchor-id="inputs">2.1.2 Inputs:</h3>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Application Domain Knowledge</strong>: This knowledge base comprises the following:</p>
+<p>a.&nbsp;&nbsp;&nbsp;&nbsp; The standards, laws, and best practices that are associated with this domain.</p>
+<p>b.&nbsp;&nbsp;&nbsp;&nbsp; The application operates in this domain.</p>
+<p>c.&nbsp;&nbsp;&nbsp;&nbsp; The stakeholders connected with this domain.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Historical Knowledge:</strong> these include the following:</p>
+<p>a.&nbsp;&nbsp;&nbsp;&nbsp; Historical patterns of discrimination: What is the existing documentation?</p>
+<p>b.&nbsp;&nbsp;&nbsp;&nbsp; Historical Data Sources. What are the historical data sources providing information to the system, how they were collected, and what historical contexts shaped their collection?</p>
+<p><strong>c.&nbsp;&nbsp;&nbsp;&nbsp; Categorical Formation</strong><em>:</em> What are the relevant categories used in this domain (e.g., race, gender, age, creditworthiness), and how have these categorizations changed over time?</p>
+<p>d.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Measurement Approaches:</strong> How are the key variables historically measured in this domain? Are these measurements encoding historical biases?</p>
+<p><strong>3.&nbsp;&nbsp;&nbsp;&nbsp; Technology Aspects:</strong></p>
+<p>a.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Previous Systems:</strong> What previous systems served similar functions in this domain? How did these systems perpetuate or challenge existing discrimination?</p>
+<p>b.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Future Amplification:</strong> How might automation intensify historical biases beyond prior systems, and what emerging features increase associated risks?</p>
+</section>
+<section id="tools-and-techniques" class="level3">
+<h3 class="anchored" data-anchor-id="tools-and-techniques">2.1.3 Tools and Techniques:</h3>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Questionnaires</strong>: Relevant questionnaires should be completed by the relevant stakeholders, domain experts, service beneficiaries, and advocates.&nbsp; These questionnaires are said to collect patterns of discrimination from the different viewpoints of domain stakeholders.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Stakeholder Register:</strong> A database to identify, analyze, and document the key stakeholders who are involved in AI system development or are affected by its implementation.</p>
+<p>3.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Stakeholder Engagement Techniques:</strong> The various ways to involve the stakeholders in process implementations, such as interviews, brainstorming, focus groups, and workshops.</p>
+<p>4.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Risk Identification Matrix:</strong> This matrix is designed to assess and classify the documented patterns of discrimination according to their severity, likelihood, and relevance. A qualitative measure, such as low, medium, and high, can be used to assess these factors. The risk score is equal to the multiplication of the three qualitative variables.&nbsp;</p>
+<p>5.&nbsp;&nbsp;&nbsp;&nbsp; <strong>User Guide:</strong> A structured and formative procedure manual designed to guide users in implementing the process in a step-by-step manner.</p>
+<p>The tools and techniques are integrated to form a unified historical and societal assessment toolkit.</p>
+</section>
+<section id="outputs" class="level3">
+<h3 class="anchored" data-anchor-id="outputs">2.1.4 Outputs:</h3>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Prioritized Discrimination Patterns</strong>: A document that describes the historical pattern of discrimination, maps them into the relevant stakeholders, and prioritizes them according to their anticipated risks associated with the AI system.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Recommendations:</strong> Documented actionable recommendations for subsequent design and development phases.</p>
+</section>
+</section>
+<section id="select-fairness-definition." class="level2">
+<h2 class="anchored" data-anchor-id="select-fairness-definition.">2.2 Select Fairness Definition.</h2>
+<section id="objectives-1" class="level3">
+<h3 class="anchored" data-anchor-id="objectives-1">2.2.1 Objectives:</h3>
+<p>The objectives of this process are to:</p>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; Translate the abstract fairness concepts into a practical selection methodology.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; Map application contexts to appropriate fairness definitions.</p>
+<p>3.&nbsp;&nbsp;&nbsp;&nbsp; Create structured approaches for navigating inherent tensions between competing fairness criteria.</p>
+<p>4.&nbsp;&nbsp;&nbsp;&nbsp; Balance theoretical thoroughness with practical usability relevant to the business environment.</p>
+<p>Figure 1.2 shows an overview of the process inputs, tools &amp; techniques, and outputs.</p>
+<p><img src="images/clipboard-3353217581.png" class="img-fluid"></p>
+<p>Figure ‎2: Select Fairness Definition</p>
+</section>
+<section id="inputs-1" class="level3">
+<h3 class="anchored" data-anchor-id="inputs-1">2.2.2 Inputs:</h3>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Prioritized Discrimination Patterns</strong>: (Output from the previous process).</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Recommendations</strong>: (Output from the previous process).</p>
+<p>3.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Fairness Definition Catalog:</strong> This catalog documents the set of fairness definitions relevant to the application domain. &nbsp;</p>
+</section>
+<section id="tools-and-techniques-1" class="level3">
+<h3 class="anchored" data-anchor-id="tools-and-techniques-1">2.2.3 Tools and Techniques</h3>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Decision Analysis:</strong> To select the most appropriate fairness metrics among the group and individual fairness models. The decision process may navigate the impossibility trade-offs by creating an explicit prioritization of fairness definitions based on institutional values or legal requirements. Moreover, the decision should consider the intersectionality of multiple marginalized groups (e.g., race &amp; gender, race &amp; age, age &amp; gender, etc.).</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Error Impact Analysis:</strong> To determine which type of error is more harmful.</p>
+<p>a.&nbsp;&nbsp;&nbsp;&nbsp; If false negatives (FN) are more harmful, then equal opportunity is a mandatory fairness definition.</p>
+<p>b.&nbsp;&nbsp;&nbsp;&nbsp; If false positives (FP) are more harmful, then predictive equality is a mandatory fairness definition.</p>
+<p>c.&nbsp;&nbsp;&nbsp;&nbsp; If both error types are equally critical, then equalized odds is a mandatory fairness definition.</p>
+<p>3.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Stakeholder Register:</strong> A database to identify, analyze, and document the key stakeholders who are involved in AI system development or are affected by its implementation.</p>
+<p>4.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Stakeholder Engagement Techniques:</strong> The various ways to involve the stakeholders in process implementations, such as interviews, brainstorming, focus groups, and workshops.</p>
+<p>5.&nbsp;&nbsp;&nbsp;&nbsp; <strong>User Guide:</strong> A structured and formative procedure manual designed to guide users in implementing the process in a step-by-step manner.</p>
+<p>The tools and techniques are integrated to form a unified fairness definition selection toolkit.</p>
+</section>
+<section id="outputs-1" class="level3">
+<h3 class="anchored" data-anchor-id="outputs-1">2..2.4 Outputs</h3>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Selected Fairness Attributes</strong>: The appropriate fairness models are selected, accompanied by their rationale and implementation guidance.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Recommendations:</strong> Documented actionable recommendations for subsequent design and development phases.</p>
+</section>
+</section>
+<section id="identify-bias-source" class="level2">
+<h2 class="anchored" data-anchor-id="identify-bias-source">2.3 Identify Bias Source</h2>
+<section id="objectives-2" class="level3">
+<h3 class="anchored" data-anchor-id="objectives-2">2.3.1 Objectives</h3>
+<p>The objectives of this process are to perform the following:</p>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; Translating theoretical bias taxonomies into practical identification methodologies for technical audiences.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; Creating structured approaches for prioritizing identified bias sources.</p>
+<p>3.&nbsp;&nbsp;&nbsp;&nbsp; Balancing comprehensive analysis with practical usability in business environments.</p>
+<p>Figure 1.3 shows an overview of the process inputs, tools &amp; techniques, and outputs.</p>
+<p><img src="images/clipboard-2628515331.png" class="img-fluid"></p>
+<p>Figure ‎3: Identify Bias Source</p>
+</section>
+<section id="inputs-2" class="level3">
+<h3 class="anchored" data-anchor-id="inputs-2">2.3.2 Inputs</h3>
+<p><strong>1.&nbsp;&nbsp;&nbsp;&nbsp; Prioritized Discrimination Patterns</strong></p>
+<p><strong>2.&nbsp;&nbsp;&nbsp;&nbsp; Selected Fairness Attributes</strong></p>
+<p><strong>3.&nbsp;&nbsp;&nbsp;&nbsp; Previous Recommendations</strong></p>
+<p>4.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Types of Bias</strong>: These include:</p>
+<p>a.&nbsp;&nbsp;&nbsp;&nbsp; Historical Bias.</p>
+<p>b.&nbsp;&nbsp;&nbsp;&nbsp; Representation Bias.</p>
+<p>c.&nbsp;&nbsp;&nbsp;&nbsp; Measurement Bias.</p>
+<p>d.&nbsp;&nbsp;&nbsp;&nbsp; Learning Bias</p>
+<p>e.&nbsp;&nbsp;&nbsp;&nbsp; Evaluation Bias.</p>
+<p>f.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Aggregation Bias.</p>
+<p>g.&nbsp;&nbsp;&nbsp;&nbsp; Deployment Bias.</p>
+</section>
+<section id="tools-and-techniques-2" class="level3">
+<h3 class="anchored" data-anchor-id="tools-and-techniques-2">2.3.3 Tools and Techniques</h3>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Detection Tools:</strong> These include</p>
+<p>a.&nbsp;&nbsp;&nbsp;&nbsp; Historical Context Assessment Tool</p>
+<p>b.&nbsp;&nbsp;&nbsp;&nbsp; Fairness Definition Selection Tool</p>
+<p>c.&nbsp;&nbsp;&nbsp;&nbsp; Quantitative Techniques</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Prioritization Framework:</strong> Thisframework includes the following elements:</p>
+<p>a.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Assessment Attributes:</strong> Which includes attributes such as severity, scope, persistence, intervention feasibility, and historical alignments.</p>
+<p>b.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Priority Scoring:</strong> Which assigns quantified weights for the assessment attributes according to a specific mathematical formula.</p>
+<p>3.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Priority Categories:</strong> The types of bias are categorized to High, Medium, and Low, according to their calculated scores.</p>
+<p>4.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Stakeholder Register:</strong> A database to identify, analyze, and document the key stakeholders who are involved in AI system development or are affected by its implementation.</p>
+<p>5.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Stakeholder Engagement Techniques:</strong> The various ways to involve the stakeholders in process implementations, such as interviews, brainstorming, focus groups, and workshops.</p>
+<p>6.&nbsp;&nbsp;&nbsp;&nbsp; <strong>User Guide:</strong> A structured and formative procedure manual designed to guide users in implementing the process in a step-by-step manner.</p>
+<p>The tools and techniques are integrated to form a unified bias source identification toolkit.</p>
+</section>
+<section id="outputs-2" class="level3">
+<h3 class="anchored" data-anchor-id="outputs-2">2.3.4 Outputs</h3>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Identified Bias Sources [Analyzed, Prioritized]:</strong> This includes a list of the identified and prioritized bias sources.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Recommendations:</strong> Documented actionable recommendations for subsequent design and development phases.</p>
+</section>
+</section>
+<section id="define-fairness-metrics" class="level2">
+<h2 class="anchored" data-anchor-id="define-fairness-metrics">2.4 Define Fairness Metrics</h2>
+<section id="objectives-3" class="level3">
+<h3 class="anchored" data-anchor-id="objectives-3">2.4.1 Objectives</h3>
+<p>This process aims at performing the following:</p>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; Translating fairness definitions into metrics.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; Selecting appropriate statistical validation approaches for different metrics.</p>
+<p>3.&nbsp;&nbsp;&nbsp;&nbsp; Creating communication strategies for fairness results.</p>
+<p>4.&nbsp;&nbsp;&nbsp;&nbsp; Developing practical implementation guidance for technical teams.</p>
+<p>5.&nbsp;&nbsp;&nbsp;&nbsp; Integrating quantitative assessment with previous fairness components.</p>
+<p>Figure 1.4 shows an overview of the process inputs, tools &amp; techniques, and outputs.</p>
+<p><img src="images/clipboard-779545881.png" class="img-fluid"></p>
+<p>Figure 4: Define Fairness Metrics</p>
+</section>
+<section id="inputs-3" class="level3">
+<h3 class="anchored" data-anchor-id="inputs-3">2.4.2 Inputs</h3>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Identified Bias Sources [Analyzed, Prioritized]:</strong> This includes a list of the identified and prioritized bias sources.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Selected Fairness Attributes</strong>: The appropriate fairness models are selected, accompanied by their rationale and implementation guidance.</p>
+<p>3.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Recommendations:</strong> Documented actionable recommendations from the previous processes.</p>
+</section>
+<section id="tools-and-techniques-3" class="level3">
+<h3 class="anchored" data-anchor-id="tools-and-techniques-3">2.4.3 Tools and Techniques</h3>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Metrics Selection Method:</strong> To select the metrics matching the selected fairness definitions.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Intersectional Analysis</strong>: To ensure that the selected metrics are workable across multiple, overlapping demographic dimensions rather than treating protected attributes in isolation.</p>
+<p>3.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Statistical Evaluation:</strong> To ensure that the selected metrics represent genuine issues rather than abstract statistical artifacts. It also enables revaluation across demographic groups with different sample sizes, distributions, and representational characteristics.</p>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Visualization and Reporting System:</strong> To create communication strategies presenting the fairness results.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Stakeholder Register:</strong> A database to identify, analyze, and document the key stakeholders who are involved in AI system development or are affected by its implementation.</p>
+<p>3.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Stakeholder Engagement Techniques:</strong> The various ways to involve the stakeholders in process implementations, such as interviews, brainstorming, focus groups, and workshops.</p>
+<p>4.&nbsp;&nbsp;&nbsp;&nbsp; <strong>User Guide:</strong> A structured and formative procedure manual designed to guide users in implementing the process in a step-by-step manner.</p>
+<p>The tools and techniques are integrated to form a unified fairness metrics identification toolkit.</p>
+</section>
+<section id="outputs-3" class="level3">
+<h3 class="anchored" data-anchor-id="outputs-3">2.4.4 Outputs</h3>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; Fairness Disparity Results</p>
+<p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Results showing primary metrics across groups.</p>
+<p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Confidence intervals, statistical significance, and acceptable thresholds.</p>
+<p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Intersection analysis results showing metric values across all intersectional groups.</p>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; Recommendations: Documented actionable recommendations for subsequent design and development phases.</p>
+</section>
+</section>
+<section id="develop-an-integrated-audit-framework" class="level2">
+<h2 class="anchored" data-anchor-id="develop-an-integrated-audit-framework">2.5 Develop an Integrated Audit Framework</h2>
+<section id="objectives-4" class="level3">
+<h3 class="anchored" data-anchor-id="objectives-4">2.5.1 Objectives</h3>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; To create a unified workflow that documents the four mentioned processes in a harmonized manner.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; To engage the key stakeholders.</p>
+<p>3.&nbsp;&nbsp;&nbsp;&nbsp; To balance comprehensiveness with ease of adoption and organizational usability.</p>
+<p>4.&nbsp;&nbsp;&nbsp;&nbsp; To create a glossary that helps various stakeholders understand the key AI ethics terminologies.</p>
+</section>
+<section id="inputs-4" class="level3">
+<h3 class="anchored" data-anchor-id="inputs-4">&nbsp;2.5.2 Inputs</h3>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; Historical and Societal Assessment Toolkit</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; Fairness Metrics Identification Toolkit</p>
+<p>3.&nbsp;&nbsp;&nbsp;&nbsp; Bias Source Identification Toolkit</p>
+<p>4.&nbsp;&nbsp;&nbsp;&nbsp; Fairness Metrics Identification Toolkit</p>
+</section>
+<section id="tools-and-techniques-4" class="level3">
+<h3 class="anchored" data-anchor-id="tools-and-techniques-4">2.5.3 Tools and Techniques</h3>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Stakeholder Register:</strong> A database to identify, analyze, and document the key stakeholders who are involved in AI system development or are affected by its implementation.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Stakeholder Engagement Techniques:</strong> The various ways to involve the stakeholders in process implementations, such as interviews, brainstorming, focus groups, and workshops.</p>
+</section>
+<section id="outputs-4" class="level3">
+<h3 class="anchored" data-anchor-id="outputs-4">2.5.4 Outputs</h3>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Fairness Audit Framework:</strong> To guide the implementation of the four processes systematically. This framework consists of the following:</p>
+<p>a.&nbsp;&nbsp;&nbsp;&nbsp; <strong>User Guide:</strong> Which systematically articulates each process with the following components:</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; i.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Process Description:</strong> Refers to the inputs, tools &amp; techniques, and outputs relevant to each process.</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ii.&nbsp;&nbsp;&nbsp;&nbsp; Procedures: A step-by-step activity description followed by the implementation team.</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; iii.&nbsp;&nbsp;&nbsp;&nbsp; RACI Matrix: Explains who is responsible, accountable, informed, and consulted to perform each process.</p>
+<p>b.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Change Request Procedures:</strong> Describes how changes to the framework would be managed.</p>
+<p>c.&nbsp;&nbsp;&nbsp;&nbsp; <strong>Stakeholder Engagement Plan</strong>: This describes how the various stakeholders are involved during the fairness audit.</p>
+<p>Figure 1.5 shows the big picture of the audit process</p>
+<p><img src="images/clipboard-2057971663.png" class="img-fluid"></p>
+<p>Figure ‎5: Fairness Audit Framework</p>
+</section>
+</section>
+</section>
+<section id="user-guide" class="level1">
+<h1>3. User Guide</h1>
+<section id="assess-historical-and-societal-context-1" class="level2">
+<h2 class="anchored" data-anchor-id="assess-historical-and-societal-context-1">3.1 Assess Historical and Societal Context</h2>
+<section id="description" class="level3">
+<h3 class="anchored" data-anchor-id="description">3.1.1 Description:</h3>
+<p>The process objectives, inputs, tools &amp; techniques, and outputs are described in Section 2.1.</p>
+</section>
+<section id="procedures" class="level3">
+<h3 class="anchored" data-anchor-id="procedures">3.1.2 Procedures:</h3>
+<p>The implementation procedure consists of three sequential steps.</p>
+<p><strong>STEP 1: Information Elicitation</strong></p>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; The Team shall engage with domain subject experts, historians, representatives of the affected communities, and technical experts to understand the different viewpoints on the discrimination patterns.&nbsp;</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; They use multiple techniques to draw out the required information, such as interviews, focus groups, and questionnaires, as appropriate to the context and the stakeholder preferences.</p>
+<p><strong>STEP 2: Compilation and Documentation</strong></p>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; The team shall compile and document the results of the elicitation activities in a context assessment document.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; The team shall revise and finalize the document with the respective stakeholders to confirm the accuracy and coverage of the document.</p>
+<p>3.&nbsp;&nbsp;&nbsp;&nbsp; The team shall prepare an executive report for the engagement of the business leadership.</p>
+<p><strong>STEP 3: Discrimination Patterns - Risk Analysis</strong></p>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; The team shall design a <strong>Risk Identification Matrix</strong> to assess and classify the documented patterns of discrimination according to their severity, likelihood, and relevance. A qualitative measure, such as low, medium, and high, can be used to assess these factors. The risk score is equal to the multiplication of the three qualitative variables.&nbsp; The following components describe the process:</p>
+<ol type="1">
+<li><ol type="a">
+<li></li>
+<li><p><strong>Historical Pattern</strong>: Specific documented pattern of discrimination with historical evidence.</p></li>
+<li></li>
+<li><p><strong>Severity</strong>: Impact of this bias if perpetuated (High/Medium/Low):</p></li>
+<li></li>
+</ol></li>
+</ol>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; i.&nbsp;&nbsp;&nbsp;&nbsp; High: Directly impacts fundamental rights or life outcomes.</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ii.&nbsp;&nbsp;&nbsp;&nbsp; Medium: Creates significant disparities in opportunities or resources.</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; iii.&nbsp;&nbsp;&nbsp;&nbsp; Low: Creates differential experiences but with limited material impact.</p>
+<ol type="1">
+<li><ol start="3" type="a">
+<li></li>
+<li><p><strong>Likelihood</strong>: Probability of this pattern manifesting in AI systems:</p></li>
+<li></li>
+</ol></li>
+</ol>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; i.&nbsp;&nbsp;&nbsp;&nbsp; High: Pattern frequently appears in similar systems.</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ii.&nbsp;&nbsp;&nbsp;&nbsp; Medium: Pattern occasionally appears in similar systems.</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; iii.&nbsp;&nbsp;&nbsp;&nbsp; Low: Pattern rarely appears in similar systems.</p>
+<ol type="1">
+<li><ol start="4" type="a">
+<li></li>
+<li><p><strong>Relevance</strong>: Applicability to the specific AI system being developed:</p></li>
+<li></li>
+</ol></li>
+</ol>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; i.&nbsp;&nbsp;&nbsp;&nbsp; High: Direct applicability to the system’s domain/purpose.</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ii.&nbsp;&nbsp;&nbsp;&nbsp; Medium: Partial applicability to certain system components.</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; iii.&nbsp;&nbsp;&nbsp;&nbsp; Low: Limited applicability but potential for manifestation.</p>
+<ol type="1">
+<li><ol start="5" type="a">
+<li></li>
+<li><p><strong>Priority Score</strong>: Calculated as Severity × Likelihood × Relevance:</p></li>
+<li></li>
+</ol></li>
+</ol>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; i.&nbsp;&nbsp;&nbsp;&nbsp; 7-9: Critical priority - Requires immediate mitigation.</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ii.&nbsp;&nbsp;&nbsp;&nbsp; 5-6: High priority - Requires mitigation if the launch is successful.</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; iii.&nbsp;&nbsp;&nbsp;&nbsp; 3-4: Medium priority - Requires monitoring after successful launch.</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; iv.&nbsp;&nbsp;&nbsp;&nbsp; 1-2: Low priority - No action needed.</p>
+<p><strong>STEP 4: Reporting and Approvals</strong></p>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; The team shall document any actionable recommendations received from the different stakeholders for subsequent design and development phases.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; The team shall present the prioritized pattern of discrimination and relevant actions to the business leadership to get their buy-in and approval.</p>
+<p><strong>STEP 5: Knowledge Management</strong></p>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; The team shall store the document in a repository, with suitable indexing and agreed-on access criteria.</p>
+</section>
+</section>
+<section id="select-fairness-definition" class="level2">
+<h2 class="anchored" data-anchor-id="select-fairness-definition">3.2 Select Fairness Definition</h2>
+<section id="description-1" class="level3">
+<h3 class="anchored" data-anchor-id="description-1">3.2.1 Description</h3>
+<p>The process objectives, inputs, tools &amp; techniques, and outputs are described in Section 2.2.</p>
+</section>
+<section id="procedures-1" class="level3">
+<h3 class="anchored" data-anchor-id="procedures-1">3.2.2 Procedures</h3>
+<p><strong>STEP 1: Prepare a Fairness Definition Catalog</strong></p>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; The team shall document the fairness definitions relevant to the application domain. The catalog may include, but is not limited to, the following:</p>
+<p>a.&nbsp;&nbsp;&nbsp;&nbsp; Group Fairness Metrics:</p>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; Demographic Parity.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; Equal Opportunity.</p>
+<p>3.&nbsp;&nbsp;&nbsp;&nbsp; Equalized Odds.</p>
+<p>4.&nbsp;&nbsp;&nbsp;&nbsp; Predictive Parity.</p>
+<p>b.&nbsp;&nbsp;&nbsp;&nbsp; Individual Fairness Metrics:</p>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; Similarity-Based Fairness.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; Fairness Through Awareness.</p>
+<p>3.&nbsp;&nbsp;&nbsp;&nbsp; Counterfactual Fairness</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; The team shall describe each fairness definition with its mathematical notion, when to use it, its limitations, and some examples to explain its application.</p>
+<p><strong>STEP 2: Select the Appropriate Fairness Definition</strong></p>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; Discuss the relevance of each fairness definition with the prioritized patterns of discrimination.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; Agree on decision-making criteria based on explicit prioritization of fairness definitions that synchronize the organizational values and legal requirements. You may consult a professional business analyst.</p>
+<p>3.&nbsp;&nbsp;&nbsp;&nbsp; Navigate the impossibility of trade-offs based on the agreed-on decision-making criteria.</p>
+<p>4.&nbsp;&nbsp;&nbsp;&nbsp; Consider the intersectionality of multiple marginalized groups (e.g., race &amp; gender, race &amp; age, age &amp; gender, etc.).</p>
+<p><strong>STEP 3: Reporting and Approvals</strong></p>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; The team shall document any actionable recommendations received from the different stakeholders for subsequent design and development phases.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; The team shall present the selected fairness definitions and the basis of selection to the business leadership to get their buy-in and approval.</p>
+<p><strong>STEP 4: Knowledge Management</strong></p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; The team shall store the document in a repository, with suitable indexing and agreed-on access criteria.</p>
+</section>
+</section>
+<section id="identify-source-bias" class="level2">
+<h2 class="anchored" data-anchor-id="identify-source-bias">3.3 Identify Source Bias</h2>
+<section id="description-2" class="level3">
+<h3 class="anchored" data-anchor-id="description-2">3.3.1 Description</h3>
+<p>The process objectives, inputs, tools &amp; techniques, and outputs are described in Section 2.33.</p>
+</section>
+<section id="procedure" class="level3">
+<h3 class="anchored" data-anchor-id="procedure">3.3.2 Procedure</h3>
+<p><strong>STEP 1: Detect the Types of Bias</strong></p>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; Study in detail the prioritized patterns of discrimination and the selected fairness definition.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; Classify the types of bias along with indicators and examples.</p>
+<p>3.&nbsp;&nbsp;&nbsp;&nbsp; Map the appropriate types of bias to the relevant pattern of discrimination and fairness definition.</p>
+<p><strong>STEP 2: Prioritize the Types of Bias</strong></p>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; Prioritize the different types of bias using assessment attributes that comprise severity, scope, persistence, intervention feasibility, and historical alignments.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; Assign quantified weights for the assessment attributes, such that:</p>
+<p>a.&nbsp;&nbsp;&nbsp;&nbsp; Priority Score = <img src="data:image/emf;base64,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" class="img-fluid">.</p>
+<p>b.&nbsp;&nbsp;&nbsp;&nbsp; Attribute = {Severity, Scope, Persistence, Intervention Feasibility, Historical Alignment}.</p>
+<p>c.&nbsp;&nbsp;&nbsp;&nbsp; Attribute<sub>i</sub> = 1 to 5.</p>
+<p>d.&nbsp;&nbsp; <img src="data:image/emf;base64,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" class="img-fluid">.</p>
+<p>3.&nbsp;&nbsp;&nbsp;&nbsp; Categorize the types of bias according to the calculated priority score, such that:</p>
+<p>a.&nbsp;&nbsp;&nbsp;&nbsp; High Priority: Score ≥ 4.0</p>
+<p>b.&nbsp;&nbsp;&nbsp;&nbsp; Medium Priority:3.0 ≤ Score &lt; 4.0</p>
+<p>c.&nbsp;&nbsp;&nbsp;&nbsp; Low Priority: Score &lt; 3.0</p>
+<p>&nbsp;<strong>STEP 3: Reporting and Approvals</strong></p>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; The team shall document any actionable recommendations received from the different stakeholders for subsequent design and development phases.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; The team shall present the prioritized types of bias and their rationale to the business leadership to get their buy-in and approval.</p>
+<p><strong>STEP 4: Knowledge Management</strong></p>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; The team shall store the document in a repository, with suitable indexing and agreed-on access criteria.</p>
+</section>
+</section>
+<section id="define-fairness-metrics-1" class="level2">
+<h2 class="anchored" data-anchor-id="define-fairness-metrics-1">3.4 Define Fairness Metrics</h2>
+<section id="description-3" class="level3">
+<h3 class="anchored" data-anchor-id="description-3">3.4.1 Description</h3>
+<p>The process objectives, inputs, tools &amp; techniques, and outputs are described in Section 2.4.</p>
+</section>
+<section id="procedures-2" class="level3">
+<h3 class="anchored" data-anchor-id="procedures-2">3.4.2 Procedures</h3>
+<p><strong>STEP 1: Suggest Fairness Metrics</strong></p>
+<p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Group the list of prioritized types of bias according to the problem type: classification, regression, ranking, or clustering.</p>
+<p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; If it is a classification problem, go to STEP 2.</p>
+<p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; If it is a regression problem, go to STEP 3.</p>
+<p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; If it is a ranking problem, go to STEP 4.</p>
+<p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; If it is a clustering problem, go to STEP 5.</p>
+<p><strong>SPEP 2: Fair Classification Metrics</strong></p>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; Use the confusion matrix metrics:</p>
+<ol type="1">
+<li><ol type="a">
+<li></li>
+<li><p>True Positive Rate (TPR) = TP / (TP + FN)</p></li>
+<li></li>
+<li><p>False Positive Rate (FPR) = FP / (FP + TN)</p></li>
+<li></li>
+<li><p>Precision (PPV) = TP / (TP + FP)</p></li>
+<li></li>
+<li><p>Negative Predictive Value (NPV) = TN / (TN + FN)</p></li>
+<li></li>
+</ol></li>
+</ol>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; Start with the highest priority bias.</p>
+<p>3.&nbsp;&nbsp;&nbsp;&nbsp; If you focus on equal positive prediction rates across groups, then use Demographic Parity.</p>
+<p>4.&nbsp;&nbsp;&nbsp;&nbsp; If you focus on equal true positive rates across groups, then use Equal Opportunity.</p>
+<p>5.&nbsp;&nbsp;&nbsp;&nbsp; If you focus on equal true and false positive rates across groups, then use Equalized Odds.</p>
+<p>6.&nbsp;&nbsp;&nbsp;&nbsp; If you focus on equal precision (positive predictive value) across groups, then use Predictive Parity.</p>
+<p>7.&nbsp;&nbsp;&nbsp;&nbsp; Repeat until covering the listed types of bias.</p>
+<p><strong>SPEP 3: Fair Regression Metrics</strong></p>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; Start with the highest priority bias.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; If you focus on whether different groups receive similar average predictions, then use Demographic Parity.</p>
+<p>3.&nbsp;&nbsp;&nbsp;&nbsp; If you want similar individuals to receive similar predictions, then use Individual Fairness, such as Similarity-Based Consistency.</p>
+<p>4.&nbsp;&nbsp;&nbsp;&nbsp; Otherwise, consult a fairness modeling SME.</p>
+<p>5.&nbsp;&nbsp;&nbsp;&nbsp; Repeat until covering the listed types of bias.</p>
+<p><strong>SPEP 4: Fair Ranking Metrics</strong></p>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; Start with the highest priority bias.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; If you want to ensure that protected groups appear proportionally in top-k results, then use Demographic Parity.</p>
+<p>3.&nbsp;&nbsp;&nbsp;&nbsp; If you want individuals to be ranked similarly regardless of group membership, then use Individual Fairness, such as Similarity-Based Consistency.</p>
+<p>4.&nbsp;&nbsp;&nbsp;&nbsp; Otherwise, consult a fairness modeling SME.</p>
+<p>5.&nbsp;&nbsp;&nbsp;&nbsp; Repeat until covering the listed types of bias.</p>
+<p><strong>SPEP 5: Fair Clustering Metrics</strong></p>
+<p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Consult a fairness modeling SME.</p>
+<p><strong>STEP 6: Validate the Fairness Metrics</strong></p>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; For group fairness metrics, use the following techniques:</p>
+<p>a.&nbsp;&nbsp;&nbsp;&nbsp; Disparity Significance Testing: To test whether fairness metric differences across groups are statistically significant.</p>
+<p>b.&nbsp;&nbsp;&nbsp;&nbsp; Error Disparity Validation: To assess whether errors are unevenly distributed across groups.</p>
+<p>c.&nbsp;&nbsp;&nbsp;&nbsp; Robustness &amp; Sensitivity Analysis: To test how fairness metrics behave under different modeling choices.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; For individual fairness metrics, use the following techniques:</p>
+<p>a.&nbsp;&nbsp;&nbsp;&nbsp; Similarity-Based Consistency Checks: To test whether similar individuals receive similar predictions.</p>
+<p>b.&nbsp;&nbsp;&nbsp;&nbsp; Counterfactual and Causal Inference: Used to simulate how predictions would change if sensitive attributes were altered.</p>
+<p>c.&nbsp;&nbsp;&nbsp;&nbsp; Robustness and Sensitivity Analysis: To test how fairness metrics behave under perturbations.</p>
+<p>3.&nbsp;&nbsp;&nbsp;&nbsp; Intersectional validation: To validate fairness across combinations of protected attributes.</p>
+<p>4.&nbsp;&nbsp;&nbsp;&nbsp; Consult a fairness modeling professional for mathematical notions and further technical details.</p>
+<p><strong>STEP 7: Recommend Intervention Strategies</strong></p>
+<p>If you have findings and recommendations for the subsequent phases, document them in a separate document titled: “Fairness Audit Recommendations”.</p>
+<p><strong>STEP 8: Reporting and Approvals</strong></p>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; The team shall document any actionable recommendations received from the different stakeholders for subsequent design and development phases.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; The team shall present the selected fairness metrics and the basis of selection to the business leadership to get their buy-in and approval.</p>
+<p><strong>STEP 9: Knowledge Management</strong></p>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; The team shall store the document in a repository, with suitable indexing and agreed-on access criteria.</p>
+</section>
+</section>
+<section id="raci-matrix" class="level2">
+<h2 class="anchored" data-anchor-id="raci-matrix">3.5 RACI Matrix</h2>
+<p>The RACI matrix, short for Responsible, Accountable, Consulted, Informed<strong>,</strong> is a powerful tool in project management and governance. It helps clarify roles, eliminate confusion, and streamline decision-making, especially in complex, multi-stakeholder initiatives, such as fairness audit projects.</p>
+<p><img src="images/clipboard-129116892.png" class="img-fluid"></p>
+</section>
+<section id="stakeholder-engagement-techniques" class="level2">
+<h2 class="anchored" data-anchor-id="stakeholder-engagement-techniques">3.6 Stakeholder Engagement Techniques</h2>
+<p>Stakeholder collaboration is crucial to the project’s success. It enables the audit team to understand the different viewpoints and to elicit the information that facilitates project work.</p>
+<p>Engagement comprises several techniques used by the audit team. These include, but are not limited to, the following:</p>
+<ol type="1">
+<li><strong>Interviews</strong></li>
+</ol>
+<ul>
+<li><p>One-on-one or small-group conversations.</p></li>
+<li><p>Deep, qualitative insight into stakeholder perspectives.</p></li>
+</ul>
+<ol start="2" type="1">
+<li><strong>Questionnaires / Surveys</strong></li>
+</ol>
+<ul>
+<li><p>Used to collect standardized responses from large audiences.</p></li>
+<li><p>Efficient quantitative analysis.</p></li>
+</ul>
+<ol start="3" type="1">
+<li><strong>Focus Groups</strong></li>
+</ol>
+<ul>
+<li><p>Facilitated discussions with selected stakeholders.</p></li>
+<li><p>Uncover collective views, conflicts, and shared priorities.</p></li>
+<li><p>Ideal for exploring sensitive or complex issues.</p></li>
+</ul>
+<ol start="4" type="1">
+<li><strong>Workshops</strong></li>
+</ol>
+<ul>
+<li><p>Interactive sessions to co-create, validate, or plan.</p></li>
+<li><p>Enable collaboration across diverse stakeholder types.</p></li>
+<li><p>Useful for scoping requirements and identifying auditing risks.</p></li>
+</ul>
+</section>
+<section id="supportive-references" class="level2">
+<h2 class="anchored" data-anchor-id="supportive-references">3.7 Supportive References</h2>
+<section id="fairness-notions" class="level3">
+<h3 class="anchored" data-anchor-id="fairness-notions">3.7.1 Fairness Notions:</h3>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp; Makhlouf, K., Zhioua, S., &amp; Palamidessi, C. (2021). Machine learning fairness notions: Bridging the gap with real-world applications.&nbsp;<em>Information Processing &amp; Management</em>,&nbsp;<em>58</em>(5), 102642.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp; Barocas, S., Hardt, M., &amp; Narayanan, A. (2023).&nbsp;<em>Fairness and machine learning: Limitations and opportunities</em>. MIT press.</p>
+</section>
+<section id="stakeholder-engagement-project-processes-and-requirements" class="level3">
+<h3 class="anchored" data-anchor-id="stakeholder-engagement-project-processes-and-requirements">3.7.2 Stakeholder Engagement, Project Processes, and Requirements&nbsp;&nbsp;</h3>
+<p>3.&nbsp;&nbsp;&nbsp;&nbsp; Project Management Institute. 2021.&nbsp;<em>A Guide to the Project Management Body of Knowledge (PMBOK Guide)</em>. 7th ed.&nbsp;Newton Square, PA: Project Management Institute.</p>
+<p>4.&nbsp;&nbsp;&nbsp;&nbsp; <em>International Institute of Business Analysis. (2015). Babok : a guide to the business analysis body of knowledge. Toronto, Ontario, Canada :International Institute of Business Analysis,</em></p>
+</section>
+</section>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
